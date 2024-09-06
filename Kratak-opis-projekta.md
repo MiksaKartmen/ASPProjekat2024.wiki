@@ -1,0 +1,3 @@
+Projekat je izrađen u ASP.NET-u i predstavlja API za restoran. Implementirane su CRUD operacije za svaku tabelu, što omogućava kreiranje, čitanje, ažuriranje i brisanje podataka. Takođe su realizovane funkcionalnosti kao što su rezervacija stola, registracija korisnika, logovanje, filtriranje stavka menija, paginacija, kao i mnoge druge funkcionalnosti.
+
+Tokom razvoja projekta ispoštovani su svi principi dobre prakse u softverskom inženjeringu. Projekat je potpuno modularan, što omogućava laku nadogradnju i izmene u budućnosti. Ova struktura osigurava da se nove funkcionalnosti mogu dodavati sa minimalnim uticajem na postojeći kod, čineći održavanje i proširenje sistema jednostavnim i efikasnim.
