@@ -37,3 +37,7 @@ Svi use case-ovi su podeljeni na komande i query: Jasna separacija odgovornosti 
 
 ## Dodatne funkcionalnosti
 I mnoge druge dodatne funkcionalnosti koje čine sistem robusnim i fleksibilnim, spremnim za buduće nadogradnje i proširenja.
+
+## Funcionalnosti i UseCase-ovi
+![aspUseCase](https://github.com/user-attachments/assets/330f5a1f-390f-4b25-b4f2-cdebba407e3c)
+![aspUseCase2](https://github.com/user-attachments/assets/60f7e52b-a65a-40fd-bd57-b4ae03d8f119)
