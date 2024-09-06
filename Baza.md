@@ -6,7 +6,7 @@ Ova baza podataka je dizajnirana da podrži sve funkcionalnosti koje su implemen
 
 Stavke sa menija: Svaka stavka iz menija (MenuItems tabela) pripada jednoj kategoriji, a kategorija može da ima podkategorije. Svaka stavka ima svoju posebnu cenu, ima određeno vreme od kada do kada se služi to jelo (doručak, ručak, večera), jedno jelo može da se posluži u više obroka.
 
-Reyervacija: Korisnik može da napravi rezervaciju koja je povezana sa predordeđenim stolovima u restoranu. Svaki sto ima određen broj ljudi koji prihvata i u rezervaciji se pored svega upisuje i broj ljudi.
+Rezervacija: Korisnik može da napravi rezervaciju koja je povezana sa predordeđenim stolovima u restoranu. Svaki sto ima određen broj ljudi koji prihvata i u rezervaciji se pored svega upisuje i broj ljudi.
 
 Korisnici: Svaki korisnik ima definisan skup funkcionalnosti koje može da izvršava. Ove funkcionalnosti su definisane u tabeli UserUseCases, koja omogućava precizno upravljanje pravima i dozvolama korisnika u sistemu.
 
